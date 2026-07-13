@@ -1,0 +1,82 @@
+[
+  {
+    "id": "D0003",
+    "text": "Case D0003: Fraud dispute at GreenLeaf Pharmacy for $247.29. Customer stated: \"Someone used my card without permission at GreenLeaf Pharmacy. I'm honestly scared and angry about this.\" Resolution after 20 days: refunded to customer."
+  },
+  {
+    "id": "D0004",
+    "text": "Case D0004: Fraud dispute at BrightBooks Retail for $92.44. Customer stated: \"I did not make this transaction of $92.44 at BrightBooks Retail. This is fraud and I want it reversed now.\" Resolution after 32 days: refunded to customer."
+  },
+  {
+    "id": "D0005",
+    "text": "Case D0005: Service Not Rendered dispute at StreamPlex Subscriptions for $331.08. Customer stated: \"Extremely disappointed - paid $331.08 and got nothing from StreamPlex Subscriptions in return.\" Resolution after 10 days: refunded to customer."
+  },
+  {
+    "id": "D0010",
+    "text": "Case D0010: Duplicate Charge dispute at HomeFix Hardware for $192.54. Customer stated: \"I was billed twice for the same order at HomeFix Hardware, total $192.54 extra. Please refund the duplicate.\" Resolution after 13 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0011",
+    "text": "Case D0011: Merchant Unresponsive dispute at Urban Grocers for $234.39. Customer stated: \"I've tried contacting Urban Grocers three times with no response. This is ridiculous.\" Resolution after 14 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0025",
+    "text": "Case D0025: Billing Error dispute at FastCart Deliveries for $173.82. Customer stated: \"There's a billing discrepancy on my statement for $173.82. Can someone look into this?\" Resolution after 5 days: refunded to customer."
+  },
+  {
+    "id": "D0028",
+    "text": "Case D0028: Billing Error dispute at QuickStay Hotels for $341.00. Customer stated: \"I was charged $341.00 but my receipt clearly shows $329.35. This is unacceptable, please fix this immediately.\" Resolution after 10 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0032",
+    "text": "Case D0032: Merchant Unresponsive dispute at GreenLeaf Pharmacy for $451.52. Customer stated: \"GreenLeaf Pharmacy has ignored my emails for weeks about this $451.52 charge. Completely unprofessional.\" Resolution after 7 days: refunded to customer."
+  },
+  {
+    "id": "D0037",
+    "text": "Case D0037: Billing Error dispute at Fly Now Airlines for $301.31. Customer stated: \"There's a billing discrepancy on my statement for $301.31. Can someone look into this?\" Resolution after 21 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0040",
+    "text": "Case D0040: Billing Error dispute at FastCart Deliveries for $45.08. Customer stated: \"I was charged $45.08 but my receipt clearly shows $38.62. This is unacceptable, please fix this immediately.\" Resolution after 19 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0045",
+    "text": "Case D0045: Duplicate Charge dispute at FastCart Deliveries for $201.14. Customer stated: \"I was billed twice for the same order at FastCart Deliveries, total $201.14 extra. Please refund the duplicate.\" Resolution after 7 days: refunded to customer."
+  },
+  {
+    "id": "D0047",
+    "text": "Case D0047: Billing Error dispute at BrightBooks Retail for $105.52. Customer stated: \"There's a billing discrepancy on my statement for $105.52. Can someone look into this?\" Resolution after 12 days: refunded to customer."
+  },
+  {
+    "id": "D0052",
+    "text": "Case D0052: Duplicate Charge dispute at GreenLeaf Pharmacy for $268.74. Customer stated: \"Two identical charges of $268.74 appeared on the same day. Clearly an error.\" Resolution after 14 days: refunded to customer."
+  },
+  {
+    "id": "D0058",
+    "text": "Case D0058: Merchant Unresponsive dispute at CityCab Rides for $481.70. Customer stated: \"No response from CityCab Rides regarding my refund request for $481.70.\" Resolution after 25 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0059",
+    "text": "Case D0059: Duplicate Charge dispute at QuickStay Hotels for $390.81. Customer stated: \"Duplicate transaction from QuickStay Hotels, quite annoyed this keeps happening.\" Resolution after 27 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0061",
+    "text": "Case D0061: Billing Error dispute at GreenLeaf Pharmacy for $193.65. Customer stated: \"There's a billing discrepancy on my statement for $193.65. Can someone look into this?\" Resolution after 14 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0062",
+    "text": "Case D0062: Fraud dispute at FastCart Deliveries for $657.78. Customer stated: \"Someone used my card without permission at FastCart Deliveries. I'm honestly scared and angry about this.\" Resolution after 11 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0067",
+    "text": "Case D0067: Billing Error dispute at MetroFuel Stations for $809.26. Customer stated: \"I was charged $809.26 but my receipt clearly shows $778.04. This is unacceptable, please fix this immediately.\" Resolution after 9 days: charge upheld, no refund."
+  },
+  {
+    "id": "D0070",
+    "text": "Case D0070: Billing Error dispute at FastCart Deliveries for $522.05. Customer stated: \"I was charged $522.05 but my receipt clearly shows $496.80. This is unacceptable, please fix this immediately.\" Resolution after 25 days: refunded to customer."
+  },
+  {
+    "id": "D0075",
+    "text": "Case D0075: Billing Error dispute at BrightBooks Retail for $689.85. Customer stated: \"Charged twice the amount I agreed to. Very frustrated, this better be corrected.\" Resolution after 25 days: charge upheld, no refund."
+  }
+]

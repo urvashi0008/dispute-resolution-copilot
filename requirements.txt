@@ -1,0 +1,7 @@
+pandas
+streamlit
+plotly
+vaderSentiment
+chromadb
+sentence-transformers
+requests

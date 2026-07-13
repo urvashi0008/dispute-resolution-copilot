@@ -1,0 +1,251 @@
+dispute_id,filed_date,merchant,category,amount,days_pending,status,complaint_text,sentiment_label,sentiment_score,priority_score
+D0001,2026-06-16,GlowSpa Wellness,Billing Error,244.65,5,Open,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,9.98
+D0002,2026-07-11,QuickStay Hotels,Billing Error,436.97,18,Escalated,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,22.86
+D0003,2026-07-14,GreenLeaf Pharmacy,Fraud,247.29,20,Resolved - Customer Favor,Someone used my card without permission at GreenLeaf Pharmacy. I'm honestly scared and angry about this.,Negative,-0.4939,43.08
+D0004,2026-07-02,BrightBooks Retail,Fraud,92.44,32,Resolved - Customer Favor,I did not make this transaction of $92.44 at BrightBooks Retail. This is fraud and I want it reversed now.,Negative,-0.5423,47.61
+D0005,2026-05-05,StreamPlex Subscriptions,Service Not Rendered,331.08,10,Resolved - Customer Favor,Extremely disappointed - paid $331.08 and got nothing from StreamPlex Subscriptions in return.,Negative,-0.5256,41.58
+D0006,2026-07-04,QuickStay Hotels,Merchant Unresponsive,660.51,28,Escalated,QuickStay Hotels has ignored my emails for weeks about this $660.51 charge. Completely unprofessional.,Negative,-0.7089,70.44
+D0007,2026-05-30,CityCab Rides,Duplicate Charge,150.82,7,Open,"Duplicate transaction from CityCab Rides, quite annoyed this keeps happening.",Negative,-0.4391,30.28
+D0008,2026-06-10,StreamPlex Subscriptions,Billing Error,400.99,30,Under Review,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,28.47
+D0009,2026-06-04,FastCart Deliveries,Billing Error,701.21,13,Escalated,"I was charged $701.21 but my receipt clearly shows $664.25. This is unacceptable, please fix this immediately.",Neutral,0.2732,27.86
+D0010,2026-05-12,HomeFix Hardware,Duplicate Charge,192.54,13,Resolved - Merchant Favor,"I was billed twice for the same order at HomeFix Hardware, total $192.54 extra. Please refund the duplicate.",Positive,0.3744,12.89
+D0011,2026-05-01,Urban Grocers,Merchant Unresponsive,234.39,14,Resolved - Merchant Favor,I've tried contacting Urban Grocers three times with no response. This is ridiculous.,Negative,-0.5719,43.27
+D0012,2026-07-08,BrightBooks Retail,Merchant Unresponsive,90.91,28,Escalated,No response from BrightBooks Retail regarding my refund request for $90.91.,Neutral,-0.296,33.03
+D0013,2026-04-29,GlowSpa Wellness,Merchant Unresponsive,336.28,15,Open,No response from GlowSpa Wellness regarding my refund request for $336.28.,Neutral,0.1779,18.23
+D0014,2026-04-23,GlowSpa Wellness,Merchant Unresponsive,237.8,11,Escalated,I've tried contacting GlowSpa Wellness three times with no response. This is ridiculous.,Neutral,-0.2023,23.22
+D0015,2026-05-11,QuickStay Hotels,Duplicate Charge,615.93,25,Escalated,"I was billed twice for the same order at QuickStay Hotels, total $615.93 extra. Please refund the duplicate.",Positive,0.3744,32.02
+D0016,2026-06-25,Fly Now Airlines,Merchant Unresponsive,523.49,12,Open,No response from Fly Now Airlines regarding my refund request for $523.49.,Neutral,-0.296,36.87
+D0017,2026-06-05,QuickStay Hotels,Service Not Rendered,748.73,8,Escalated,Extremely disappointed - paid $748.73 and got nothing from QuickStay Hotels in return.,Negative,-0.5256,52.76
+D0018,2026-05-07,QuickStay Hotels,Fraud,72.79,18,Escalated,Someone used my card without permission at QuickStay Hotels. I'm honestly scared and angry about this.,Negative,-0.4939,36.84
+D0019,2026-06-17,QuickStay Hotels,Merchant Unresponsive,521.51,30,Under Review,No response from QuickStay Hotels regarding my refund request for $521.51.,Neutral,-0.296,46.81
+D0020,2026-05-09,BrightBooks Retail,Merchant Unresponsive,380.81,15,Escalated,BrightBooks Retail has ignored my emails for weeks about this $380.81 charge. Completely unprofessional.,Negative,-0.7089,54.99
+D0021,2026-07-14,QuickStay Hotels,Merchant Unresponsive,506.35,3,Open,QuickStay Hotels has ignored my emails for weeks about this $506.35 charge. Completely unprofessional.,Negative,-0.7089,52.01
+D0022,2026-06-09,QuickStay Hotels,Fraud,444.32,41,Escalated,I did not make this transaction of $444.32 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,62.97
+D0023,2026-05-15,MetroFuel Stations,Merchant Unresponsive,217.9,26,Escalated,MetroFuel Stations has ignored my emails for weeks about this $217.90 charge. Completely unprofessional.,Negative,-0.7089,56.3
+D0024,2026-07-08,GreenLeaf Pharmacy,Fraud,404.97,16,Escalated,Unrecognized charge of $404.97. I never shopped at GreenLeaf Pharmacy. Please investigate urgently.,Positive,0.3182,20.81
+D0025,2026-05-18,FastCart Deliveries,Billing Error,173.82,5,Resolved - Customer Favor,There's a billing discrepancy on my statement for $173.82. Can someone look into this?,Neutral,0.0,7.89
+D0026,2026-05-05,MetroFuel Stations,Fraud,734.23,16,Escalated,Unrecognized charge of $734.23. I never shopped at MetroFuel Stations. Please investigate urgently.,Positive,0.3182,30.5
+D0027,2026-06-23,BrightBooks Retail,Service Not Rendered,723.66,14,Under Review,BrightBooks Retail took my payment of $723.66 but I never received the product.,Neutral,0.0,29.07
+D0028,2026-05-17,QuickStay Hotels,Billing Error,341.0,10,Resolved - Merchant Favor,"I was charged $341.00 but my receipt clearly shows $329.35. This is unacceptable, please fix this immediately.",Neutral,0.2732,15.59
+D0029,2026-07-07,Urban Grocers,Billing Error,629.34,24,Escalated,"I was charged $629.34 but my receipt clearly shows $603.89. This is unacceptable, please fix this immediately.",Neutral,0.2732,31.85
+D0030,2026-05-10,StreamPlex Subscriptions,Duplicate Charge,146.46,3,Open,"Duplicate transaction from StreamPlex Subscriptions, quite annoyed this keeps happening.",Negative,-0.4391,27.93
+D0031,2026-05-03,FastCart Deliveries,Fraud,801.23,25,Escalated,I did not make this transaction of $801.23 at FastCart Deliveries. This is fraud and I want it reversed now.,Negative,-0.5423,64.58
+D0032,2026-06-11,GreenLeaf Pharmacy,Merchant Unresponsive,451.52,7,Resolved - Customer Favor,GreenLeaf Pharmacy has ignored my emails for weeks about this $451.52 charge. Completely unprofessional.,Negative,-0.7089,52.62
+D0033,2026-07-05,QuickStay Hotels,Merchant Unresponsive,396.78,1,Open,QuickStay Hotels has ignored my emails for weeks about this $396.78 charge. Completely unprofessional.,Negative,-0.7089,47.68
+D0034,2026-07-06,StreamPlex Subscriptions,Billing Error,306.42,29,Escalated,There's a billing discrepancy on my statement for $306.42. Can someone look into this?,Neutral,0.0,25.13
+D0035,2026-04-22,FastCart Deliveries,Duplicate Charge,525.75,17,Escalated,"Duplicate transaction from FastCart Deliveries, quite annoyed this keeps happening.",Negative,-0.4391,46.87
+D0036,2026-06-30,GlowSpa Wellness,Service Not Rendered,127.13,29,Escalated,Extremely disappointed - paid $127.13 and got nothing from GlowSpa Wellness in return.,Negative,-0.7003,54.87
+D0037,2026-04-18,Fly Now Airlines,Billing Error,301.31,21,Resolved - Merchant Favor,There's a billing discrepancy on my statement for $301.31. Can someone look into this?,Neutral,0.0,20.53
+D0038,2026-06-09,FastCart Deliveries,Billing Error,368.69,2,Escalated,"I was charged $368.69 but my receipt clearly shows $341.39. This is unacceptable, please fix this immediately.",Neutral,0.2732,11.96
+D0039,2026-05-21,Fly Now Airlines,Duplicate Charge,475.65,18,Escalated,"I was billed twice for the same order at Fly Now Airlines, total $475.65 extra. Please refund the duplicate.",Positive,0.3744,24.0
+D0040,2026-05-28,FastCart Deliveries,Billing Error,45.08,19,Resolved - Merchant Favor,"I was charged $45.08 but my receipt clearly shows $38.62. This is unacceptable, please fix this immediately.",Neutral,0.2732,11.88
+D0041,2026-07-09,TechBazaar Electronics,Service Not Rendered,826.78,29,Escalated,Extremely disappointed - paid $826.78 and got nothing from TechBazaar Electronics in return.,Negative,-0.5256,66.72
+D0042,2026-05-23,QuickStay Hotels,Duplicate Charge,753.25,20,Under Review,"I was billed twice for the same order at QuickStay Hotels, total $753.25 extra. Please refund the duplicate.",Positive,0.3744,33.28
+D0043,2026-06-02,FastCart Deliveries,Duplicate Charge,35.7,26,Under Review,Two identical charges of $35.70 appeared on the same day. Clearly an error.,Neutral,-0.2732,29.16
+D0044,2026-05-15,FastCart Deliveries,Fraud,47.34,24,Escalated,Someone used my card without permission at FastCart Deliveries. I'm honestly scared and angry about this.,Negative,-0.4939,39.42
+D0045,2026-04-21,FastCart Deliveries,Duplicate Charge,201.14,7,Resolved - Customer Favor,"I was billed twice for the same order at FastCart Deliveries, total $201.14 extra. Please refund the duplicate.",Positive,0.3744,9.81
+D0046,2026-05-07,Fly Now Airlines,Merchant Unresponsive,348.73,11,Open,I've tried contacting Fly Now Airlines three times with no response. This is ridiculous.,Negative,-0.5719,44.97
+D0047,2026-05-20,BrightBooks Retail,Billing Error,105.52,12,Resolved - Customer Favor,There's a billing discrepancy on my statement for $105.52. Can someone look into this?,Neutral,0.0,9.77
+D0048,2026-06-12,StreamPlex Subscriptions,Fraud,496.45,12,Open,Unrecognized charge of $496.45. I never shopped at StreamPlex Subscriptions. Please investigate urgently.,Positive,0.3182,21.28
+D0049,2026-04-20,StreamPlex Subscriptions,Duplicate Charge,634.53,7,Open,"Duplicate transaction from StreamPlex Subscriptions, quite annoyed this keeps happening.",Negative,-0.4391,44.52
+D0050,2026-06-06,HomeFix Hardware,Merchant Unresponsive,119.06,17,Escalated,I've tried contacting HomeFix Hardware three times with no response. This is ridiculous.,Negative,-0.5719,41.54
+D0051,2026-04-20,FastCart Deliveries,Merchant Unresponsive,175.19,13,Under Review,No response from FastCart Deliveries regarding my refund request for $175.19.,Neutral,-0.296,27.18
+D0052,2026-06-18,GreenLeaf Pharmacy,Duplicate Charge,268.74,14,Resolved - Customer Favor,Two identical charges of $268.74 appeared on the same day. Clearly an error.,Neutral,-0.2732,29.35
+D0053,2026-06-23,GlowSpa Wellness,Merchant Unresponsive,677.77,22,Escalated,No response from GlowSpa Wellness regarding my refund request for $677.77.,Neutral,0.1779,32.17
+D0054,2026-06-14,HomeFix Hardware,Billing Error,809.92,22,Escalated,"I was charged $809.92 but my receipt clearly shows $799.76. This is unacceptable, please fix this immediately.",Neutral,0.2732,36.06
+D0055,2026-07-05,QuickStay Hotels,Service Not Rendered,525.41,15,Under Review,Extremely disappointed - paid $525.41 and got nothing from QuickStay Hotels in return.,Negative,-0.5256,50.08
+D0056,2026-07-14,CityCab Rides,Billing Error,562.81,29,Open,There's a billing discrepancy on my statement for $562.81. Can someone look into this?,Neutral,0.0,32.67
+D0057,2026-05-04,FastCart Deliveries,Merchant Unresponsive,402.9,8,Open,I've tried contacting FastCart Deliveries three times with no response. This is ridiculous.,Negative,-0.5719,44.9
+D0058,2026-06-04,CityCab Rides,Merchant Unresponsive,481.7,25,Resolved - Merchant Favor,No response from CityCab Rides regarding my refund request for $481.70.,Neutral,-0.296,42.87
+D0059,2026-06-13,QuickStay Hotels,Duplicate Charge,390.81,27,Resolved - Merchant Favor,"Duplicate transaction from QuickStay Hotels, quite annoyed this keeps happening.",Negative,-0.4391,48.46
+D0060,2026-06-02,CityCab Rides,Duplicate Charge,210.8,11,Open,"I was billed twice for the same order at CityCab Rides, total $210.80 extra. Please refund the duplicate.",Positive,0.3744,12.31
+D0061,2026-05-22,GreenLeaf Pharmacy,Billing Error,193.65,14,Resolved - Merchant Favor,There's a billing discrepancy on my statement for $193.65. Can someone look into this?,Neutral,0.0,13.48
+D0062,2026-04-16,FastCart Deliveries,Fraud,657.78,11,Resolved - Merchant Favor,Someone used my card without permission at FastCart Deliveries. I'm honestly scared and angry about this.,Negative,-0.4939,50.16
+D0063,2026-05-22,TechBazaar Electronics,Duplicate Charge,727.63,18,Under Review,Two identical charges of $727.63 appeared on the same day. Clearly an error.,Neutral,-0.2732,45.07
+D0064,2026-04-19,GreenLeaf Pharmacy,Billing Error,295.67,26,Escalated,"I was charged $295.67 but my receipt clearly shows $261.25. This is unacceptable, please fix this immediately.",Neutral,0.2732,23.15
+D0065,2026-05-25,MetroFuel Stations,Service Not Rendered,460.99,19,Open,Paid $460.99 for a service from MetroFuel Stations that was never delivered. I want my money back.,Neutral,-0.0572,26.98
+D0066,2026-05-27,QuickStay Hotels,Fraud,56.99,30,Escalated,Someone used my card without permission at QuickStay Hotels. I'm honestly scared and angry about this.,Negative,-0.4939,43.04
+D0067,2026-05-22,MetroFuel Stations,Billing Error,809.26,9,Resolved - Merchant Favor,"I was charged $809.26 but my receipt clearly shows $778.04. This is unacceptable, please fix this immediately.",Neutral,0.2732,28.82
+D0068,2026-07-06,QuickStay Hotels,Service Not Rendered,202.23,25,Open,Paid $202.23 for a service from QuickStay Hotels that was never delivered. I want my money back.,Neutral,-0.0572,22.7
+D0069,2026-06-28,Urban Grocers,Billing Error,142.24,16,Under Review,There's a billing discrepancy on my statement for $142.24. Can someone look into this?,Neutral,0.0,13.07
+D0070,2026-06-30,FastCart Deliveries,Billing Error,522.05,25,Resolved - Customer Favor,"I was charged $522.05 but my receipt clearly shows $496.80. This is unacceptable, please fix this immediately.",Neutral,0.2732,29.25
+D0071,2026-05-27,MetroFuel Stations,Merchant Unresponsive,773.2,13,Under Review,MetroFuel Stations has ignored my emails for weeks about this $773.20 charge. Completely unprofessional.,Negative,-0.7089,65.42
+D0072,2026-06-06,FastCart Deliveries,Billing Error,597.16,28,Open,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,33.13
+D0073,2026-05-11,TechBazaar Electronics,Fraud,324.43,31,Escalated,Someone used my card without permission at TechBazaar Electronics. I'm honestly scared and angry about this.,Negative,-0.4939,51.47
+D0074,2026-05-17,QuickStay Hotels,Service Not Rendered,545.71,23,Escalated,Paid $545.71 for a service from QuickStay Hotels that was never delivered. I want my money back.,Neutral,-0.0572,31.7
+D0075,2026-05-07,BrightBooks Retail,Billing Error,689.85,25,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,34.19
+D0076,2026-06-09,TechBazaar Electronics,Billing Error,795.41,29,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,39.52
+D0077,2026-06-21,GreenLeaf Pharmacy,Billing Error,725.55,16,Escalated,There's a billing discrepancy on my statement for $725.55. Can someone look into this?,Neutral,0.0,30.24
+D0078,2026-07-13,MetroFuel Stations,Duplicate Charge,245.68,17,Open,"I was billed twice for the same order at MetroFuel Stations, total $245.68 extra. Please refund the duplicate.",Positive,0.3744,16.67
+D0079,2026-04-23,CityCab Rides,Duplicate Charge,591.66,23,Open,"I was billed twice for the same order at CityCab Rides, total $591.66 extra. Please refund the duplicate.",Positive,0.3744,30.19
+D0080,2026-05-28,GreenLeaf Pharmacy,Billing Error,569.41,16,Resolved - Customer Favor,There's a billing discrepancy on my statement for $569.41. Can someone look into this?,Neutral,0.0,25.65
+D0081,2026-06-05,StreamPlex Subscriptions,Fraud,393.88,26,Escalated,Unrecognized charge of $393.88. I never shopped at StreamPlex Subscriptions. Please investigate urgently.,Positive,0.3182,26.04
+D0082,2026-06-21,QuickStay Hotels,Merchant Unresponsive,651.43,7,Escalated,I've tried contacting QuickStay Hotels three times with no response. This is ridiculous.,Negative,-0.5719,51.66
+D0083,2026-07-02,HomeFix Hardware,Duplicate Charge,513.32,27,Escalated,"I was billed twice for the same order at HomeFix Hardware, total $513.32 extra. Please refund the duplicate.",Positive,0.3744,30.11
+D0084,2026-07-09,Fly Now Airlines,Duplicate Charge,120.7,2,Under Review,"Duplicate transaction from Fly Now Airlines, quite annoyed this keeps happening.",Negative,-0.4391,26.62
+D0085,2026-05-15,CityCab Rides,Duplicate Charge,494.34,16,Under Review,"I was billed twice for the same order at CityCab Rides, total $494.34 extra. Please refund the duplicate.",Positive,0.3744,23.44
+D0086,2026-05-13,FastCart Deliveries,Billing Error,69.56,3,Open,"I was charged $69.56 but my receipt clearly shows $59.34. This is unacceptable, please fix this immediately.",Neutral,0.2732,3.71
+D0087,2026-06-29,HomeFix Hardware,Fraud,844.92,45,Escalated,Unrecognized charge of $844.92. I never shopped at HomeFix Hardware. Please investigate urgently.,Positive,0.3182,49.87
+D0088,2026-05-19,HomeFix Hardware,Duplicate Charge,332.62,10,Resolved - Merchant Favor,Two identical charges of $332.62 appeared on the same day. Clearly an error.,Neutral,-0.2732,29.0
+D0089,2026-06-18,QuickStay Hotels,Service Not Rendered,97.86,21,Escalated,Extremely disappointed - paid $97.86 and got nothing from QuickStay Hotels in return.,Negative,-0.5256,40.83
+D0090,2026-05-23,Urban Grocers,Merchant Unresponsive,145.7,15,Resolved - Merchant Favor,I've tried contacting Urban Grocers three times with no response. This is ridiculous.,Negative,-0.5719,41.22
+D0091,2026-07-05,Fly Now Airlines,Billing Error,732.77,22,Escalated,There's a billing discrepancy on my statement for $732.77. Can someone look into this?,Neutral,0.0,33.79
+D0092,2026-05-21,GlowSpa Wellness,Merchant Unresponsive,794.61,4,Under Review,I've tried contacting GlowSpa Wellness three times with no response. This is ridiculous.,Neutral,-0.2023,35.72
+D0093,2026-05-03,QuickStay Hotels,Billing Error,271.86,30,Escalated,"I was charged $271.86 but my receipt clearly shows $250.46. This is unacceptable, please fix this immediately.",Neutral,0.2732,24.67
+D0094,2026-05-06,Fly Now Airlines,Fraud,242.33,41,Escalated,Unrecognized charge of $242.33. I never shopped at Fly Now Airlines. Please investigate urgently.,Positive,0.3182,29.91
+D0095,2026-07-03,GreenLeaf Pharmacy,Fraud,224.06,24,Open,Unrecognized charge of $224.06. I never shopped at GreenLeaf Pharmacy. Please investigate urgently.,Positive,0.3182,19.93
+D0096,2026-05-09,HomeFix Hardware,Duplicate Charge,161.28,21,Resolved - Customer Favor,"I was billed twice for the same order at HomeFix Hardware, total $161.28 extra. Please refund the duplicate.",Positive,0.3744,16.41
+D0097,2026-05-15,GreenLeaf Pharmacy,Duplicate Charge,824.16,12,Resolved - Customer Favor,"Duplicate transaction from GreenLeaf Pharmacy, quite annoyed this keeps happening.",Negative,-0.4391,52.88
+D0098,2026-04-21,QuickStay Hotels,Fraud,428.72,35,Open,Someone used my card without permission at QuickStay Hotels. I'm honestly scared and angry about this.,Negative,-0.4939,56.76
+D0099,2026-05-10,Fly Now Airlines,Billing Error,660.08,27,Resolved - Merchant Favor,There's a billing discrepancy on my statement for $660.08. Can someone look into this?,Neutral,0.0,34.43
+D0100,2026-05-19,StreamPlex Subscriptions,Merchant Unresponsive,431.24,25,Escalated,I've tried contacting StreamPlex Subscriptions three times with no response. This is ridiculous.,Negative,-0.5719,55.18
+D0101,2026-06-29,MetroFuel Stations,Fraud,598.04,11,Under Review,Unrecognized charge of $598.04. I never shopped at MetroFuel Stations. Please investigate urgently.,Positive,0.3182,23.71
+D0102,2026-06-30,StreamPlex Subscriptions,Merchant Unresponsive,92.83,15,Under Review,I've tried contacting StreamPlex Subscriptions three times with no response. This is ridiculous.,Negative,-0.5719,39.66
+D0103,2026-05-14,Fly Now Airlines,Duplicate Charge,361.93,16,Escalated,"Duplicate transaction from Fly Now Airlines, quite annoyed this keeps happening.",Negative,-0.4391,41.5
+D0104,2026-06-27,Urban Grocers,Merchant Unresponsive,638.15,28,Escalated,I've tried contacting Urban Grocers three times with no response. This is ridiculous.,Negative,-0.5719,62.93
+D0105,2026-06-06,FastCart Deliveries,Billing Error,17.14,27,Resolved - Merchant Favor,"I was charged $17.14 but my receipt clearly shows $1.00. This is unacceptable, please fix this immediately.",Neutral,0.2732,15.5
+D0106,2026-05-27,CityCab Rides,Fraud,652.0,39,Under Review,Unrecognized charge of $652.00. I never shopped at CityCab Rides. Please investigate urgently.,Positive,0.3182,40.85
+D0107,2026-06-04,GreenLeaf Pharmacy,Duplicate Charge,358.0,24,Resolved - Merchant Favor,Two identical charges of $358.00 appeared on the same day. Clearly an error.,Neutral,-0.2732,37.53
+D0108,2026-07-10,FastCart Deliveries,Merchant Unresponsive,142.01,5,Resolved - Customer Favor,FastCart Deliveries has ignored my emails for weeks about this $142.01 charge. Completely unprofessional.,Negative,-0.7089,42.4
+D0109,2026-06-26,CityCab Rides,Merchant Unresponsive,396.53,14,Under Review,CityCab Rides has ignored my emails for weeks about this $396.53 charge. Completely unprofessional.,Negative,-0.7089,54.89
+D0110,2026-04-22,BrightBooks Retail,Fraud,593.41,15,Resolved - Merchant Favor,Someone used my card without permission at BrightBooks Retail. I'm honestly scared and angry about this.,Negative,-0.4939,50.49
+D0111,2026-04-26,MetroFuel Stations,Fraud,466.75,14,Escalated,Unrecognized charge of $466.75. I never shopped at MetroFuel Stations. Please investigate urgently.,Positive,0.3182,21.51
+D0112,2026-07-02,BrightBooks Retail,Duplicate Charge,377.37,25,Open,Two identical charges of $377.37 appeared on the same day. Clearly an error.,Neutral,-0.2732,38.65
+D0113,2026-07-07,Fly Now Airlines,Billing Error,285.85,10,Resolved - Merchant Favor,"I was charged $285.85 but my receipt clearly shows $272.30. This is unacceptable, please fix this immediately.",Neutral,0.2732,13.97
+D0114,2026-06-22,GreenLeaf Pharmacy,Merchant Unresponsive,165.35,3,Resolved - Merchant Favor,No response from GreenLeaf Pharmacy regarding my refund request for $165.35.,Neutral,-0.296,21.33
+D0115,2026-04-24,CityCab Rides,Merchant Unresponsive,208.88,9,Open,I've tried contacting CityCab Rides three times with no response. This is ridiculous.,Negative,-0.5719,39.74
+D0116,2026-05-31,GlowSpa Wellness,Billing Error,383.84,19,Escalated,There's a billing discrepancy on my statement for $383.84. Can someone look into this?,Neutral,0.0,21.85
+D0117,2026-05-14,CityCab Rides,Fraud,849.48,16,Escalated,Unrecognized charge of $849.48. I never shopped at CityCab Rides. Please investigate urgently.,Positive,0.3182,33.89
+D0118,2026-04-21,Fly Now Airlines,Merchant Unresponsive,33.32,13,Escalated,No response from Fly Now Airlines regarding my refund request for $33.32.,Neutral,-0.296,23.0
+D0119,2026-05-12,FastCart Deliveries,Service Not Rendered,775.37,27,Resolved - Customer Favor,Paid $775.37 for a service from FastCart Deliveries that was never delivered. I want my money back.,Neutral,-0.0572,40.68
+D0120,2026-04-19,TechBazaar Electronics,Merchant Unresponsive,533.44,25,Under Review,No response from TechBazaar Electronics regarding my refund request for $533.44.,Neutral,-0.296,44.39
+D0121,2026-07-10,GlowSpa Wellness,Billing Error,673.49,19,Under Review,"I was charged $673.49 but my receipt clearly shows $636.65. This is unacceptable, please fix this immediately.",Neutral,0.2732,30.38
+D0122,2026-05-06,TechBazaar Electronics,Fraud,182.66,33,Escalated,Someone used my card without permission at TechBazaar Electronics. I'm honestly scared and angry about this.,Negative,-0.4939,48.4
+D0123,2026-06-07,Fly Now Airlines,Duplicate Charge,417.34,24,Open,Two identical charges of $417.34 appeared on the same day. Clearly an error.,Neutral,-0.2732,39.28
+D0124,2026-04-19,QuickStay Hotels,Service Not Rendered,733.22,13,Resolved - Customer Favor,Paid $733.22 for a service from QuickStay Hotels that was never delivered. I want my money back.,Neutral,-0.0572,31.66
+D0125,2026-04-19,QuickStay Hotels,Merchant Unresponsive,394.75,24,Resolved - Merchant Favor,No response from QuickStay Hotels regarding my refund request for $394.75.,Neutral,-0.296,39.75
+D0126,2026-05-04,QuickStay Hotels,Billing Error,35.9,11,Under Review,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,7.17
+D0127,2026-05-23,FastCart Deliveries,Service Not Rendered,267.33,4,Escalated,Paid $267.33 for a service from FastCart Deliveries that was never delivered. I want my money back.,Neutral,-0.0572,12.95
+D0128,2026-06-27,CityCab Rides,Billing Error,755.86,13,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,29.47
+D0129,2026-05-13,QuickStay Hotels,Fraud,97.68,36,Resolved - Customer Favor,I did not make this transaction of $97.68 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,49.99
+D0130,2026-05-29,Urban Grocers,Fraud,212.15,16,Resolved - Customer Favor,Unrecognized charge of $212.15. I never shopped at Urban Grocers. Please investigate urgently.,Positive,0.3182,15.13
+D0131,2026-06-29,GlowSpa Wellness,Billing Error,245.36,28,Open,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,22.78
+D0132,2026-06-02,GlowSpa Wellness,Service Not Rendered,57.23,8,Under Review,Paid $57.23 for a service from GlowSpa Wellness that was never delivered. I want my money back.,Positive,0.3975,6.13
+D0133,2026-06-15,StreamPlex Subscriptions,Merchant Unresponsive,693.9,11,Open,I've tried contacting StreamPlex Subscriptions three times with no response. This is ridiculous.,Negative,-0.5719,55.13
+D0134,2026-06-22,QuickStay Hotels,Billing Error,224.3,4,Open,"I was charged $224.30 but my receipt clearly shows $218.78. This is unacceptable, please fix this immediately.",Neutral,0.2732,8.82
+D0135,2026-06-22,FastCart Deliveries,Billing Error,285.35,9,Escalated,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,13.4
+D0136,2026-05-29,QuickStay Hotels,Billing Error,389.31,17,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,20.9
+D0137,2026-04-21,HomeFix Hardware,Duplicate Charge,773.81,17,Escalated,"Duplicate transaction from HomeFix Hardware, quite annoyed this keeps happening.",Negative,-0.4391,54.17
+D0138,2026-04-18,QuickStay Hotels,Fraud,350.35,16,Escalated,Someone used my card without permission at QuickStay Hotels. I'm honestly scared and angry about this.,Negative,-0.4939,43.89
+D0139,2026-06-09,QuickStay Hotels,Merchant Unresponsive,69.84,20,Resolved - Customer Favor,I've tried contacting QuickStay Hotels three times with no response. This is ridiculous.,Negative,-0.5719,41.76
+D0140,2026-07-02,StreamPlex Subscriptions,Fraud,520.53,17,Under Review,Someone used my card without permission at StreamPlex Subscriptions. I'm honestly scared and angry about this.,Negative,-0.4939,49.46
+D0141,2026-05-22,Urban Grocers,Fraud,393.67,16,Escalated,Someone used my card without permission at Urban Grocers. I'm honestly scared and angry about this.,Negative,-0.4939,45.17
+D0142,2026-07-06,TechBazaar Electronics,Billing Error,785.69,3,Open,There's a billing discrepancy on my statement for $785.69. Can someone look into this?,Neutral,0.0,24.79
+D0143,2026-04-30,FastCart Deliveries,Duplicate Charge,479.57,18,Open,Two identical charges of $479.57 appeared on the same day. Clearly an error.,Neutral,-0.2732,37.77
+D0144,2026-07-08,GlowSpa Wellness,Duplicate Charge,739.86,10,Resolved - Customer Favor,"I was billed twice for the same order at GlowSpa Wellness, total $739.86 extra. Please refund the duplicate.",Positive,0.6666,27.33
+D0145,2026-07-01,Urban Grocers,Merchant Unresponsive,202.24,12,Resolved - Customer Favor,Urban Grocers has ignored my emails for weeks about this $202.24 charge. Completely unprofessional.,Negative,-0.7089,48.06
+D0146,2026-04-26,HomeFix Hardware,Duplicate Charge,720.7,20,Open,"Duplicate transaction from HomeFix Hardware, quite annoyed this keeps happening.",Negative,-0.4391,54.28
+D0147,2026-04-16,FastCart Deliveries,Billing Error,165.65,25,Escalated,There's a billing discrepancy on my statement for $165.65. Can someone look into this?,Neutral,0.0,18.76
+D0148,2026-07-06,QuickStay Hotels,Billing Error,563.88,5,Open,"I was charged $563.88 but my receipt clearly shows $532.77. This is unacceptable, please fix this immediately.",Neutral,0.2732,19.37
+D0149,2026-05-28,Urban Grocers,Fraud,299.65,29,Open,I did not make this transaction of $299.65 at Urban Grocers. This is fraud and I want it reversed now.,Negative,-0.5423,52.04
+D0150,2026-05-19,FastCart Deliveries,Billing Error,83.12,22,Resolved - Merchant Favor,There's a billing discrepancy on my statement for $83.12. Can someone look into this?,Neutral,0.0,14.67
+D0151,2026-06-08,FastCart Deliveries,Billing Error,373.98,22,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,23.23
+D0152,2026-07-14,QuickStay Hotels,Fraud,515.44,23,Escalated,I did not make this transaction of $515.44 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,55.06
+D0153,2026-05-12,FastCart Deliveries,Billing Error,115.19,24,Under Review,There's a billing discrepancy on my statement for $115.19. Can someone look into this?,Neutral,0.0,16.72
+D0154,2026-05-30,Urban Grocers,Merchant Unresponsive,572.82,3,Open,I've tried contacting Urban Grocers three times with no response. This is ridiculous.,Negative,-0.5719,47.12
+D0155,2026-05-02,MetroFuel Stations,Duplicate Charge,495.76,13,Resolved - Merchant Favor,Two identical charges of $495.76 appeared on the same day. Clearly an error.,Neutral,-0.2732,35.47
+D0156,2026-04-26,QuickStay Hotels,Fraud,684.1,39,Resolved - Customer Favor,I did not make this transaction of $684.10 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,68.91
+D0157,2026-07-04,QuickStay Hotels,Fraud,349.38,35,Resolved - Customer Favor,I did not make this transaction of $349.38 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,56.84
+D0158,2026-05-10,QuickStay Hotels,Merchant Unresponsive,110.21,7,Resolved - Customer Favor,I've tried contacting QuickStay Hotels three times with no response. This is ridiculous.,Negative,-0.5719,35.73
+D0159,2026-06-26,FastCart Deliveries,Duplicate Charge,212.28,9,Escalated,"Duplicate transaction from FastCart Deliveries, quite annoyed this keeps happening.",Negative,-0.4391,33.2
+D0160,2026-04-25,FastCart Deliveries,Billing Error,809.33,16,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,32.71
+D0161,2026-04-25,HomeFix Hardware,Merchant Unresponsive,536.48,11,Escalated,HomeFix Hardware has ignored my emails for weeks about this $536.48 charge. Completely unprofessional.,Negative,-0.7089,57.34
+D0162,2026-05-30,GlowSpa Wellness,Duplicate Charge,508.84,17,Escalated,Two identical charges of $508.84 appeared on the same day. Clearly an error.,Neutral,-0.2732,38.08
+D0163,2026-07-03,QuickStay Hotels,Duplicate Charge,79.07,20,Resolved - Merchant Favor,Two identical charges of $79.07 appeared on the same day. Clearly an error.,Neutral,-0.2732,27.1
+D0164,2026-05-02,BrightBooks Retail,Duplicate Charge,49.25,21,Escalated,"Duplicate transaction from BrightBooks Retail, quite annoyed this keeps happening.",Negative,-0.4391,35.07
+D0165,2026-06-01,QuickStay Hotels,Billing Error,101.42,23,Escalated,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,15.76
+D0166,2026-05-09,Urban Grocers,Fraud,381.92,20,Escalated,Someone used my card without permission at Urban Grocers. I'm honestly scared and angry about this.,Negative,-0.4939,47.05
+D0167,2026-04-25,FastCart Deliveries,Merchant Unresponsive,58.73,21,Escalated,I've tried contacting FastCart Deliveries three times with no response. This is ridiculous.,Negative,-0.5719,41.99
+D0168,2026-04-21,GlowSpa Wellness,Billing Error,619.32,30,Under Review,There's a billing discrepancy on my statement for $619.32. Can someone look into this?,Neutral,0.0,34.89
+D0169,2026-04-22,GlowSpa Wellness,Service Not Rendered,274.04,23,Under Review,Extremely disappointed - paid $274.04 and got nothing from GlowSpa Wellness in return.,Negative,-0.7003,55.86
+D0170,2026-06-02,QuickStay Hotels,Merchant Unresponsive,552.32,27,Escalated,No response from QuickStay Hotels regarding my refund request for $552.32.,Neutral,-0.296,46.05
+D0171,2026-04-23,FastCart Deliveries,Merchant Unresponsive,454.54,22,Resolved - Customer Favor,FastCart Deliveries has ignored my emails for weeks about this $454.54 charge. Completely unprofessional.,Negative,-0.7089,61.04
+D0172,2026-05-13,QuickStay Hotels,Billing Error,806.3,7,Under Review,"I was charged $806.30 but my receipt clearly shows $798.60. This is unacceptable, please fix this immediately.",Neutral,0.2732,27.62
+D0173,2026-05-08,FastCart Deliveries,Billing Error,658.68,2,Under Review,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,20.5
+D0174,2026-06-23,QuickStay Hotels,Duplicate Charge,658.87,24,Resolved - Merchant Favor,Two identical charges of $658.87 appeared on the same day. Clearly an error.,Neutral,-0.2732,46.38
+D0175,2026-05-18,Urban Grocers,Fraud,252.91,24,Escalated,Someone used my card without permission at Urban Grocers. I'm honestly scared and angry about this.,Negative,-0.4939,45.47
+D0176,2026-04-19,FastCart Deliveries,Service Not Rendered,177.0,19,Resolved - Merchant Favor,FastCart Deliveries took my payment of $177.00 but I never received the product.,Neutral,0.0,15.76
+D0177,2026-06-19,StreamPlex Subscriptions,Fraud,150.32,18,Open,Unrecognized charge of $150.32. I never shopped at StreamPlex Subscriptions. Please investigate urgently.,Positive,0.3182,14.42
+D0178,2026-05-09,TechBazaar Electronics,Service Not Rendered,609.02,28,Escalated,Paid $609.02 for a service from TechBazaar Electronics that was never delivered. I want my money back.,Neutral,-0.0572,36.34
+D0179,2026-05-20,Fly Now Airlines,Service Not Rendered,138.04,3,Under Review,Fly Now Airlines took my payment of $138.04 but I never received the product.,Neutral,0.0,5.73
+D0180,2026-05-28,MetroFuel Stations,Fraud,346.04,25,Escalated,I did not make this transaction of $346.04 at MetroFuel Stations. This is fraud and I want it reversed now.,Negative,-0.5423,51.19
+D0181,2026-04-22,QuickStay Hotels,Service Not Rendered,715.71,11,Under Review,Paid $715.71 for a service from QuickStay Hotels that was never delivered. I want my money back.,Neutral,-0.0572,30.03
+D0182,2026-04-15,FastCart Deliveries,Merchant Unresponsive,130.89,16,Open,FastCart Deliveries has ignored my emails for weeks about this $130.89 charge. Completely unprofessional.,Negative,-0.7089,48.19
+D0183,2026-04-28,Urban Grocers,Billing Error,800.09,17,Resolved - Customer Favor,"I was charged $800.09 but my receipt clearly shows $784.55. This is unacceptable, please fix this immediately.",Neutral,0.2732,32.99
+D0184,2026-05-17,QuickStay Hotels,Fraud,677.91,14,Escalated,Someone used my card without permission at QuickStay Hotels. I'm honestly scared and angry about this.,Negative,-0.4939,52.42
+D0185,2026-06-26,QuickStay Hotels,Merchant Unresponsive,217.02,10,Resolved - Customer Favor,QuickStay Hotels has ignored my emails for weeks about this $217.02 charge. Completely unprofessional.,Negative,-0.7089,47.39
+D0186,2026-05-29,QuickStay Hotels,Merchant Unresponsive,452.11,3,Open,I've tried contacting QuickStay Hotels three times with no response. This is ridiculous.,Negative,-0.5719,43.57
+D0187,2026-07-12,QuickStay Hotels,Fraud,326.71,32,Resolved - Customer Favor,I did not make this transaction of $326.71 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,54.51
+D0188,2026-06-02,GlowSpa Wellness,Duplicate Charge,628.88,5,Escalated,"Duplicate transaction from GlowSpa Wellness, quite annoyed this keeps happening.",Neutral,0.0018,21.29
+D0189,2026-04-16,GlowSpa Wellness,Duplicate Charge,586.71,16,Under Review,"I was billed twice for the same order at GlowSpa Wellness, total $586.71 extra. Please refund the duplicate.",Positive,0.6666,26.16
+D0190,2026-06-19,BrightBooks Retail,Billing Error,183.33,29,Escalated,There's a billing discrepancy on my statement for $183.33. Can someone look into this?,Neutral,0.0,21.51
+D0191,2026-04-23,BrightBooks Retail,Merchant Unresponsive,226.52,7,Open,No response from BrightBooks Retail regarding my refund request for $226.52.,Neutral,-0.296,25.36
+D0192,2026-05-19,QuickStay Hotels,Fraud,757.72,34,Escalated,I did not make this transaction of $757.72 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,68.3
+D0193,2026-07-04,CityCab Rides,Service Not Rendered,448.6,24,Resolved - Merchant Favor,Extremely disappointed - paid $448.60 and got nothing from CityCab Rides in return.,Negative,-0.5256,52.82
+D0194,2026-06-03,QuickStay Hotels,Billing Error,100.67,22,Escalated,There's a billing discrepancy on my statement for $100.67. Can someone look into this?,Neutral,0.0,15.18
+D0195,2026-07-09,GreenLeaf Pharmacy,Merchant Unresponsive,308.54,24,Resolved - Customer Favor,No response from GreenLeaf Pharmacy regarding my refund request for $308.54.,Neutral,-0.296,37.21
+D0196,2026-07-05,Fly Now Airlines,Service Not Rendered,806.5,22,Resolved - Customer Favor,Extremely disappointed - paid $806.50 and got nothing from Fly Now Airlines in return.,Negative,-0.5256,62.24
+D0197,2026-04-28,GlowSpa Wellness,Service Not Rendered,134.22,22,Open,Paid $134.22 for a service from GlowSpa Wellness that was never delivered. I want my money back.,Positive,0.3975,16.17
+D0198,2026-05-03,FastCart Deliveries,Fraud,334.68,12,Resolved - Merchant Favor,Someone used my card without permission at FastCart Deliveries. I'm honestly scared and angry about this.,Negative,-0.4939,41.21
+D0199,2026-05-25,FastCart Deliveries,Merchant Unresponsive,457.1,11,Under Review,FastCart Deliveries has ignored my emails for weeks about this $457.10 charge. Completely unprofessional.,Negative,-0.7089,55.01
+D0200,2026-06-29,QuickStay Hotels,Merchant Unresponsive,777.81,9,Resolved - Merchant Favor,QuickStay Hotels has ignored my emails for weeks about this $777.81 charge. Completely unprofessional.,Negative,-0.7089,63.34
+D0201,2026-06-29,Fly Now Airlines,Service Not Rendered,425.15,5,Resolved - Merchant Favor,Paid $425.15 for a service from Fly Now Airlines that was never delivered. I want my money back.,Neutral,-0.0572,18.15
+D0202,2026-06-04,CityCab Rides,Billing Error,584.41,22,Escalated,"I was charged $584.41 but my receipt clearly shows $560.16. This is unacceptable, please fix this immediately.",Neutral,0.2732,29.42
+D0203,2026-04-15,Fly Now Airlines,Billing Error,146.52,30,Under Review,There's a billing discrepancy on my statement for $146.52. Can someone look into this?,Neutral,0.0,20.98
+D0204,2026-05-12,QuickStay Hotels,Billing Error,130.96,1,Resolved - Customer Favor,There's a billing discrepancy on my statement for $130.96. Can someone look into this?,Neutral,0.0,4.41
+D0205,2026-06-05,StreamPlex Subscriptions,Merchant Unresponsive,86.99,13,Resolved - Merchant Favor,No response from StreamPlex Subscriptions regarding my refund request for $86.99.,Neutral,-0.296,24.58
+D0206,2026-06-04,GreenLeaf Pharmacy,Merchant Unresponsive,119.65,21,Escalated,I've tried contacting GreenLeaf Pharmacy three times with no response. This is ridiculous.,Negative,-0.5719,43.78
+D0207,2026-04-24,TechBazaar Electronics,Duplicate Charge,666.52,19,Escalated,"I was billed twice for the same order at TechBazaar Electronics, total $666.52 extra. Please refund the duplicate.",Positive,0.3744,30.17
+D0208,2026-06-25,MetroFuel Stations,Billing Error,118.67,10,Escalated,There's a billing discrepancy on my statement for $118.67. Can someone look into this?,Neutral,0.0,9.05
+D0209,2026-06-08,Urban Grocers,Service Not Rendered,448.28,28,Escalated,Paid $448.28 for a service from Urban Grocers that was never delivered. I want my money back.,Neutral,-0.0572,31.61
+D0210,2026-05-07,StreamPlex Subscriptions,Billing Error,267.86,3,Under Review,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,9.55
+D0211,2026-04-28,QuickStay Hotels,Merchant Unresponsive,616.73,11,Open,QuickStay Hotels has ignored my emails for weeks about this $616.73 charge. Completely unprofessional.,Negative,-0.7089,59.71
+D0212,2026-06-18,BrightBooks Retail,Duplicate Charge,235.99,25,Open,Two identical charges of $235.99 appeared on the same day. Clearly an error.,Neutral,-0.2732,34.49
+D0213,2026-06-13,StreamPlex Subscriptions,Merchant Unresponsive,267.25,26,Resolved - Merchant Favor,I've tried contacting StreamPlex Subscriptions three times with no response. This is ridiculous.,Negative,-0.5719,50.9
+D0214,2026-05-16,FastCart Deliveries,Billing Error,362.04,7,Under Review,There's a billing discrepancy on my statement for $362.04. Can someone look into this?,Neutral,0.0,14.54
+D0215,2026-05-24,TechBazaar Electronics,Service Not Rendered,303.38,5,Open,TechBazaar Electronics took my payment of $303.38 but I never received the product.,Neutral,0.0,11.71
+D0216,2026-07-08,QuickStay Hotels,Fraud,132.63,28,Resolved - Merchant Favor,I did not make this transaction of $132.63 at QuickStay Hotels. This is fraud and I want it reversed now.,Negative,-0.5423,46.57
+D0217,2026-06-04,MetroFuel Stations,Duplicate Charge,794.68,7,Resolved - Merchant Favor,"Duplicate transaction from MetroFuel Stations, quite annoyed this keeps happening.",Negative,-0.4391,49.23
+D0218,2026-05-25,MetroFuel Stations,Fraud,90.19,42,Escalated,I did not make this transaction of $90.19 at MetroFuel Stations. This is fraud and I want it reversed now.,Negative,-0.5423,53.1
+D0219,2026-04-22,TechBazaar Electronics,Billing Error,428.24,22,Open,"I was charged $428.24 but my receipt clearly shows $408.16. This is unacceptable, please fix this immediately.",Neutral,0.2732,24.83
+D0220,2026-05-29,MetroFuel Stations,Duplicate Charge,652.82,2,Under Review,Two identical charges of $652.82 appeared on the same day. Clearly an error.,Neutral,-0.2732,33.98
+D0221,2026-06-09,QuickStay Hotels,Merchant Unresponsive,653.28,27,Open,QuickStay Hotels has ignored my emails for weeks about this $653.28 charge. Completely unprofessional.,Negative,-0.7089,69.67
+D0222,2026-05-29,GreenLeaf Pharmacy,Duplicate Charge,298.14,25,Escalated,"Duplicate transaction from GreenLeaf Pharmacy, quite annoyed this keeps happening.",Negative,-0.4391,44.62
+D0223,2026-06-02,StreamPlex Subscriptions,Billing Error,129.43,26,Resolved - Merchant Favor,"I was charged $129.43 but my receipt clearly shows $103.21. This is unacceptable, please fix this immediately.",Neutral,0.2732,18.25
+D0224,2026-06-24,StreamPlex Subscriptions,Fraud,526.91,35,Resolved - Customer Favor,Unrecognized charge of $526.91. I never shopped at StreamPlex Subscriptions. Please investigate urgently.,Positive,0.3182,34.95
+D0225,2026-06-06,FastCart Deliveries,Merchant Unresponsive,606.8,16,Resolved - Customer Favor,I've tried contacting FastCart Deliveries three times with no response. This is ridiculous.,Negative,-0.5719,55.34
+D0226,2026-04-17,BrightBooks Retail,Merchant Unresponsive,680.29,21,Escalated,I've tried contacting BrightBooks Retail three times with no response. This is ridiculous.,Negative,-0.5719,60.28
+D0227,2026-06-15,GlowSpa Wellness,Service Not Rendered,498.03,24,Escalated,GlowSpa Wellness took my payment of $498.03 but I never received the product.,Neutral,0.2382,27.99
+D0228,2026-06-26,GlowSpa Wellness,Merchant Unresponsive,717.37,27,Open,No response from GlowSpa Wellness regarding my refund request for $717.37.,Neutral,0.1779,36.11
+D0229,2026-06-25,QuickStay Hotels,Billing Error,276.93,14,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,15.93
+D0230,2026-07-07,MetroFuel Stations,Duplicate Charge,629.42,23,Escalated,"I was billed twice for the same order at MetroFuel Stations, total $629.42 extra. Please refund the duplicate.",Positive,0.3744,31.3
+D0231,2026-06-22,BrightBooks Retail,Fraud,329.65,39,Resolved - Customer Favor,Unrecognized charge of $329.65. I never shopped at BrightBooks Retail. Please investigate urgently.,Positive,0.3182,31.37
+D0232,2026-04-17,FastCart Deliveries,Duplicate Charge,552.16,9,Under Review,"I was billed twice for the same order at FastCart Deliveries, total $552.16 extra. Please refund the duplicate.",Positive,0.3744,21.25
+D0233,2026-06-08,Fly Now Airlines,Service Not Rendered,835.19,23,Escalated,Extremely disappointed - paid $835.19 and got nothing from Fly Now Airlines in return.,Negative,-0.5256,63.64
+D0234,2026-06-09,CityCab Rides,Merchant Unresponsive,795.3,10,Escalated,No response from CityCab Rides regarding my refund request for $795.30.,Neutral,-0.296,43.76
+D0235,2026-06-26,MetroFuel Stations,Fraud,303.19,28,Escalated,Unrecognized charge of $303.19. I never shopped at MetroFuel Stations. Please investigate urgently.,Positive,0.3182,24.48
+D0236,2026-06-17,MetroFuel Stations,Merchant Unresponsive,639.03,7,Resolved - Customer Favor,No response from MetroFuel Stations regarding my refund request for $639.03.,Neutral,-0.296,37.5
+D0237,2026-06-13,QuickStay Hotels,Merchant Unresponsive,505.0,2,Under Review,No response from QuickStay Hotels regarding my refund request for $505.00.,Neutral,-0.296,30.77
+D0238,2026-04-18,QuickStay Hotels,Fraud,409.46,18,Escalated,Unrecognized charge of $409.46. I never shopped at QuickStay Hotels. Please investigate urgently.,Positive,0.3182,22.05
+D0239,2026-05-15,QuickStay Hotels,Merchant Unresponsive,750.34,16,Resolved - Customer Favor,I've tried contacting QuickStay Hotels three times with no response. This is ridiculous.,Negative,-0.5719,59.57
+D0240,2026-06-15,QuickStay Hotels,Duplicate Charge,559.67,18,Open,"I was billed twice for the same order at QuickStay Hotels, total $559.67 extra. Please refund the duplicate.",Positive,0.3744,26.47
+D0241,2026-05-25,FastCart Deliveries,Service Not Rendered,45.34,26,Resolved - Customer Favor,Paid $45.34 for a service from FastCart Deliveries that was never delivered. I want my money back.,Neutral,-0.0572,18.64
+D0242,2026-06-08,HomeFix Hardware,Billing Error,835.8,15,Resolved - Merchant Favor,"I was charged $835.80 but my receipt clearly shows $801.01. This is unacceptable, please fix this immediately.",Neutral,0.2732,32.93
+D0243,2026-06-24,CityCab Rides,Billing Error,109.06,24,Resolved - Customer Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,16.54
+D0244,2026-06-20,FastCart Deliveries,Duplicate Charge,489.1,6,Resolved - Merchant Favor,Two identical charges of $489.10 appeared on the same day. Clearly an error.,Neutral,-0.2732,31.39
+D0245,2026-06-27,QuickStay Hotels,Merchant Unresponsive,169.29,16,Under Review,QuickStay Hotels has ignored my emails for weeks about this $169.29 charge. Completely unprofessional.,Negative,-0.7089,49.32
+D0246,2026-06-06,Urban Grocers,Duplicate Charge,811.62,19,Open,Two identical charges of $811.62 appeared on the same day. Clearly an error.,Neutral,-0.2732,48.1
+D0247,2026-06-05,FastCart Deliveries,Billing Error,113.72,6,Resolved - Customer Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,6.68
+D0248,2026-06-16,MetroFuel Stations,Billing Error,528.21,5,Resolved - Merchant Favor,"Charged twice the amount I agreed to. Very frustrated, this better be corrected.",Neutral,0.0802,18.32
+D0249,2026-05-07,TechBazaar Electronics,Duplicate Charge,777.19,26,Under Review,"I was billed twice for the same order at TechBazaar Electronics, total $777.19 extra. Please refund the duplicate.",Positive,0.3744,37.32
+D0250,2026-05-08,HomeFix Hardware,Duplicate Charge,453.8,23,Escalated,"Duplicate transaction from HomeFix Hardware, quite annoyed this keeps happening.",Negative,-0.4391,48.09
