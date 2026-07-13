@@ -87,35 +87,37 @@ def chunk_case_summaries(json_path: str):
 # ---- 2 & 3. Embed + store --------------------------------------------------
 
 def build_vector_store(force_rebuild=False):
-    client = chromadb.PersistentClient(path=CHROMA_DIR)
+    import os
+    os.makedirs(CHROMA_DIR, exist_ok=True)
 
-    existing = [c.name for c in client.list_collections()]
-    if COLLECTION_NAME in existing and not force_rebuild:
-        return client.get_collection(
-            COLLECTION_NAME,
-            embedding_function=embedding_functions.SentenceTransformerEmbeddingFunction(model_name=EMBED_MODEL_NAME),
+    client = chromadb.PersistentClient(path=CHROMA_DIR)
+    embed_fn = embedding_functions.SentenceTransformerEmbeddingFunction(model_name=EMBED_MODEL_NAME)
+
+    if force_rebuild:
+        try:
+            client.delete_collection(COLLECTION_NAME)
+        except Exception:
+            pass
+
+    collection = client.get_or_create_collection(COLLECTION_NAME, embedding_function=embed_fn)
+
+    # Only populate if empty (avoids re-adding duplicate chunks on every Streamlit rerun)
+    if collection.count() == 0:
+        policy_path = os.path.join(DATA_DIR, "dispute_policy.md")
+        cases_path = os.path.join(DATA_DIR, "past_case_summaries.json")
+
+        with open(policy_path) as f:
+            policy_text = f.read()
+
+        all_chunks = chunk_markdown_by_section(policy_text, "dispute_policy.md")
+        all_chunks += chunk_case_summaries(cases_path)
+
+        collection.add(
+            documents=[c["text"] for c in all_chunks],
+            metadatas=[{"source": c["source"], "title": c["title"]} for c in all_chunks],
+            ids=[f"chunk_{i}" for i in range(len(all_chunks))],
         )
 
-    if COLLECTION_NAME in existing:
-        client.delete_collection(COLLECTION_NAME)
-
-    embed_fn = embedding_functions.SentenceTransformerEmbeddingFunction(model_name=EMBED_MODEL_NAME)
-    collection = client.create_collection(COLLECTION_NAME, embedding_function=embed_fn)
-
-    policy_path = os.path.join(DATA_DIR, "dispute_policy.md")
-    cases_path = os.path.join(DATA_DIR, "past_case_summaries.json")
-
-    with open(policy_path) as f:
-        policy_text = f.read()
-
-    all_chunks = chunk_markdown_by_section(policy_text, "dispute_policy.md")
-    all_chunks += chunk_case_summaries(cases_path)
-
-    collection.add(
-        documents=[c["text"] for c in all_chunks],
-        metadatas=[{"source": c["source"], "title": c["title"]} for c in all_chunks],
-        ids=[f"chunk_{i}" for i in range(len(all_chunks))],
-    )
     return collection
 
 
